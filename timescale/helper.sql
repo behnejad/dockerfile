@@ -25,7 +25,8 @@ SET CLIENT_ENCODING TO 'utf8';
 -- extension related
 select * from pg_available_extension_versions() where name = 'timescaledb';
 CREATE EXTENSION IF NOT EXISTS timescaledb CASCADE;
-ALTER EXTENSION timescaledb UPDATE;
+ALTER EXTENSION timescaledb UPDATE; -- psql -X -U postgres -d
+DROP EXTENSION timescaledb;
 
 \c my_db == switch db
 \dt == list tables
