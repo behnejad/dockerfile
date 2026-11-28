@@ -11,6 +11,8 @@ services:
     container_name: shalgham1
     restart: unless-stopped
     command: start-dev
+    entrypoint: /bin/bash
+    hostname: storm-supervisor
     network_mode: host
     user: 0:0
     labels:
